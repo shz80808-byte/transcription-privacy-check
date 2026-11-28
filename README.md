@@ -30,6 +30,8 @@ Checked 2026-11-28. Plans and free tiers change — re-check before relying on a
 |---|---|---|---|---|
 | [Whisper Transcriber Suite](https://github.com/Milomilo777/whisper-transcriber-suite) | Your device (desktop app, Windows / macOS / Linux) | No | Free, open source (BSD-3-Clause) | Offline Whisper GUI with batch subtitles (SRT, VTT, DOCX, PDF) and speaker labels. Its "no cloud, your audio never leaves your computer" claim matches how it is built. |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Your device (CLI / library, any OS) | No | Free, open source (MIT) | Not a GUI — you supply the model files and run the command. |
+| [Buzz](https://github.com/chidiwilliams/buzz) | Your device (desktop app, Windows / macOS / Linux) | No | Free, open source (MIT) | Offline transcription and translation, built on Whisper; exports TXT / SRT / VTT. Actively maintained (last commit 2026-11-28). |
+| [whisper-web](https://github.com/xenova/whisper-web) | Your browser tab (WebAssembly + Web Workers, via Transformers.js) | No | Free, open source demo | The reference example of transcription that really does run in the page. Note: no licence file in the repo and no commits since 2024 — treat it as a reference, not a maintained product. |
 | [DictJet](https://dictjet.com) | **The site's servers** (browser UI, audio uploaded for a transcription job) | No | First 30 minutes of each file free, 3 files a day | Browser-side decoding, but the job runs server-side, so the audio does reach the service. Listed for completeness — the maintainer of this repo works on DictJet. |
 
 Ordering is by *where the audio goes*, not by preference. Nothing in the table is a ranking.
